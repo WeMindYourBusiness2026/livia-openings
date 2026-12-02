@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:27:32-06:00",
+  "generated_at": "2026-12-02T16:25:53-06:00",
   "timezone": "America/Chicago",
   "range": {
     "start": "2026-12-02",
@@ -7,15 +7,6 @@
   },
   "public_booking_url": "https://squareup.com/appointments/book/4kaou5syf6d1oi/LN2SHGJX6SNFK/services",
   "slots": [
-    {
-      "slot_id": "2026-12-02T14:00-15:30",
-      "date": "2026-12-02",
-      "weekday": "Wednesday",
-      "start": "14:00",
-      "end": "15:30",
-      "length_minutes": 90,
-      "status": "booked"
-    },
     {
       "slot_id": "2026-12-03T15:00-16:00",
       "date": "2026-12-03",

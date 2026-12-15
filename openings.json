@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:27:41-06:00",
+  "generated_at": "2026-12-14T18:23:38-06:00",
   "timezone": "America/Chicago",
   "range": {
     "start": "2026-12-14",
@@ -14,7 +14,7 @@
       "start": "13:00",
       "end": "14:30",
       "length_minutes": 90,
-      "status": "open"
+      "status": "booked"
     },
     {
       "slot_id": "2026-12-16T10:00-11:30",

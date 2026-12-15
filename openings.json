@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:37:49-06:00",
+  "generated_at": "2026-12-15T17:19:41-06:00",
   "timezone": "America/Chicago",
   "range": {
     "start": "2026-12-15",
@@ -23,6 +23,15 @@
       "start": "15:00",
       "end": "16:00",
       "length_minutes": 60,
+      "status": "open"
+    },
+    {
+      "slot_id": "2026-12-17T10:00-11:30",
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "start": "10:00",
+      "end": "11:30",
+      "length_minutes": 90,
       "status": "open"
     },
     {

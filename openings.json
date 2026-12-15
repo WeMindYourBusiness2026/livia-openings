@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:34:49-06:00",
+  "generated_at": "2026-12-15T16:37:49-06:00",
   "timezone": "America/Chicago",
   "range": {
     "start": "2026-12-15",
@@ -41,7 +41,7 @@
       "start": "13:30",
       "end": "14:30",
       "length_minutes": 60,
-      "status": "open"
+      "status": "booked"
     }
   ]
 }
